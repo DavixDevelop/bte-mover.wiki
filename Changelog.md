@@ -2,7 +2,7 @@
 - [1.4](https://github.com/DavixDevelop/bte-mover/releases/tag/v1.4)
     - Switched to mwiede actively maintained fork of [JSch](https://github.com/mwiede/jsch)
     - Added the Bouncy Castle Provider (bcprov-jdk15on)
-    - Added support for `ssh-ed25519` host key types via Bouncy Castle for older release of java (Java 8)
+    - Added support for `ssh-ed25519` host key type via Bouncy Castle for older releases of Java (Java 8)
 - [1.3](https://github.com/DavixDevelop/bte-mover/releases/tag/v1.3)
     - Fixed Jsch region client not uploading the full 2d/3d region to the target sftp server
     - Fixed Jsch region client not downloading the full content of the 2d/3d region from the source sftp server
