@@ -23,8 +23,8 @@ where the .jar file is located. This way, if any exceptions occur, they will be 
 <img src="https://github.com/DavixDevelop/bte-mover/raw/master/docs/images/how_to_use.png" />
 
 #### Shapefile import
-As the application need's an input shapefile to work, you must either acquire on, or create one inside a gis tool, such a QGIS. 
-It's recommended that the shapefile uses the WGS84 projection, but it can use other projections defined in the EPSG database.
+As the application need's an input shapefile to work, you must either acquire one or create one inside a gis tool, such as QGIS. 
+It's recommended that the shapefile uses the WGS84 projection, but it can use other projections defined in the EPSG database. For example, you can search online for `<country name> shapefile` and you will find a suitable shapefile to use.
 
 Once you've acquired such a shapefile, you can import it with the `Import` button. 
 
@@ -101,7 +101,7 @@ If for any reason an error occurs during the transfers, the whole process **stop
 
 Once the transfer process finishes, the application display's on the bottom how long it took to transfer the files.
 
-###Known limits
+### Known limits
 - To avoid problems, it's recommended to use a shapefile with a single feature and not multiple ones
 - If you zoom out a lot have the OSM layer toggled on and specify a big resolution for the exported image, ex 8192, the OSM layer won't get rendered, due to the 128 tiles limit.
 
